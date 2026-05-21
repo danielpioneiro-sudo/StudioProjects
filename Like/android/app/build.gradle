@@ -1,0 +1,25 @@
+apply plugin: 'com.android.application'
+apply plugin: 'io.flutter.app'
+
+android {
+    compileSdkVersion 33
+    defaultConfig {
+        applicationId "com.example.like" // Altere para o ID correto do seu app
+        minSdkVersion 21
+        targetSdkVersion 33
+        versionCode 1
+        versionName "1.0"
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.4.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.0'
+    implementation 'io.flutter:flutter_embedding_debug' // Use a versão correta do Flutter para debug
+}
